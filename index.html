@@ -740,6 +740,10 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
       if (!r.ok) throw new Error('bad status');
       btn.hidden = true;
       okMsg.hidden = false;
+      // Заявка ушла, отправляем событие в счётчик Авито Рекламы
+      if (window._apxl && window._apxl.sendEvent) {
+        window._apxl.sendEvent({ type: 'reachGoal', id: 6779980, goalName: 'lead_form_submit' });
+      }
     }).catch(function () {
       failMsg.hidden = false;
     }).finally(function () {
