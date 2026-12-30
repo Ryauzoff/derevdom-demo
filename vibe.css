@@ -223,3 +223,30 @@ body:has(> .v-page) { margin: 0; }
   .v-page [data-v-act="pan"] [data-v-stage] { overflow-x: auto; }
   .v-page [data-v-pan] { transform: none !important; }
 }
+
+/* ---- липкая шапка: выезжает после первого экрана и остаётся сверху ------ */
+.v-topbar { position: fixed; z-index: 55; top: 0; left: 0; right: 0;
+  transform: translateY(-102%); transition: transform .3s ease;
+  background: var(--v-canvas); border-bottom: 1px solid var(--v-hair-strong); }
+.v-topbar.is-on { transform: none; box-shadow: 0 6px 18px rgb(23 26 29 / .07); }
+.v-topbar__in { display: flex; align-items: center; gap: var(--v-4); padding-block: .55rem; }
+.v-topbar__mark { font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-base);
+  letter-spacing: -.01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; }
+.v-topbar__mark i { width: .7em; height: .7em; border: .18em solid var(--v-accent); display: inline-block; }
+.v-topbar__nav { display: flex; align-items: baseline; gap: var(--v-4); margin-left: var(--v-4); }
+.v-topbar__nav a { font-size: var(--v-t-sm); font-weight: 500; text-decoration: none;
+  padding: .5em 0; margin: -.5em 0; }
+.v-topbar__nav a[aria-current] { color: var(--v-accent); }
+.v-topbar__tel { margin-left: auto; font-family: var(--v-font-display); font-weight: 600;
+  font-size: var(--v-t-sm); text-decoration: none; white-space: nowrap; padding: .4em 0; margin-block: -.4em; }
+.v-topbar .v-btn { padding-block: .55em; font-size: var(--v-t-sm); white-space: nowrap; }
+@media (hover: hover) and (pointer: fine) {
+  .v-topbar__mark:hover, .v-topbar__nav a:hover, .v-topbar__tel:hover { color: var(--v-accent); }
+}
+@media (max-width: 860px) {
+  .v-topbar__nav { display: none; }
+  .v-topbar .v-btn { display: none; }
+  .v-topbar__in { padding-block: .65rem; }
+}
+/* якоря не прячутся под липкой шапкой */
+.v-page section[id] { scroll-margin-top: 3.5rem; }

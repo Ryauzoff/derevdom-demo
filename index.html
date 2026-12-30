@@ -55,12 +55,12 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="yandex-verification" content="7c3013406b5e7a9e" />
 <title>Артель мастеров · ремонт и восстановление деревянных домов в Перми</title>
-<meta name="description" content="Ремонт и восстановление деревянных домов в Перми и Пермском крае: замена венцов, фундамент, кровля, фасад и утепление. Осматриваем дом и составляем понятную смету в договоре.">
+<meta name="description" content="Ремонт и восстановление деревянных домов в Перми и Пермском крае: замена венцов, фундамент, кровля, фасад и утепление. Предварительная консультация бесплатна, подробное обследование согласовывается отдельно.">
 <link rel="canonical" href="https://xn-----6kcbkpcc2clfupegfjmg9qoa.xn--p1ai/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xn-----6kcbkpcc2clfupegfjmg9qoa.xn--p1ai/">
 <meta property="og:title" content="Артель мастеров · ремонт и восстановление деревянных домов в Перми">
-<meta property="og:description" content="Меняем венцы и усиливаем фундаменты, ремонтируем кровли, утепляем и обновляем фасады. Осмотр дома и понятная смета в договоре.">
+<meta property="og:description" content="Меняем венцы и усиливаем фундаменты, ремонтируем кровли, утепляем и обновляем фасады. Предварительная консультация бесплатна, стоимость и объём работ фиксируются в договоре.">
 <meta property="og:image" content="https://xn-----6kcbkpcc2clfupegfjmg9qoa.xn--p1ai/assets/preview2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -85,7 +85,8 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 fill=%27none%27 stroke=%27%23b4763a%27 stroke-width=%275%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="vibe.css">
+<link rel="stylesheet" href="vibe.css?v=4">
+<link rel="stylesheet" href="zayavka.css?v=2">
 <style>
   /* ---- тема: бумага, чернила, дерево ------------------------------------ */
   .v-page {
@@ -192,6 +193,9 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
   .services h3 { font-size: var(--v-t-base); font-weight: 600; }
   .services h3 b { font-family: var(--v-font-display); font-weight: 600; color: var(--v-accent); margin-right: .5em; font-variant-numeric: tabular-nums; }
   .services li p { font-size: var(--v-t-sm); color: var(--v-ink-soft); margin: 0; }
+  .services h3 a { color: inherit; text-decoration: none; }
+  .services h3 a:hover { color: var(--v-accent); }
+  .services li p a { color: inherit; text-decoration-color: var(--v-accent); }
   @media (max-width: 860px) {
     .services ol { grid-template-columns: 1fr 1fr; }
   }
@@ -369,10 +373,31 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
   @media (hover: hover) and (pointer: fine) {
     .title__mark:hover, .reviews__rating a:hover { color: var(--v-accent); }
   }
+
+  /* шапка видна сразу: первый экран отступает на её высоту */
+  .cover .title { padding-top: calc(var(--v-6) + 3rem); }
+  @media (max-width: 860px) { .cover .title { padding-top: calc(var(--v-5) + 3rem); } }
+  @media (max-width: 600px) { .cover .title { padding-top: calc(var(--v-4) + 3rem); } }
+  @media (min-width: 861px) and (max-height: 840px) { .cover .title { padding-top: calc(var(--v-4) + 3rem); } }
 </style>
 </head>
 <body>
 <div class="v-page">
+
+  <!-- Липкая шапка: видна сразу и остаётся сверху -->
+  <header class="v-topbar is-on" data-topbar>
+    <div class="v-wrap v-topbar__in">
+      <a class="v-topbar__mark" href="index.html"><i aria-hidden="true"></i>Артель мастеров</a>
+      <nav class="v-topbar__nav" aria-label="Разделы сайта">
+        <a href="zamena-ventsov.html">Замена венцов</a>
+        <a href="fundamenty.html">Фундаменты</a>
+        <a href="krovlya.html">Кровля</a>
+        <a href="fasady-okna.html">Фасады и окна</a>
+      </nav>
+      <a class="v-topbar__tel" href="tel:+79026324992">+7 (902) 632-49-92</a>
+      <a class="v-btn" href="#zayavka" data-open-form data-form-action="estimate">Получить оценку</a>
+    </div>
+  </header>
 
   <main id="top">
 
@@ -385,7 +410,6 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
         <div class="cover__scrim" aria-hidden="true"></div>
         <div class="v-wrap title">
           <div class="title__head">
-            <a class="title__mark" href="#top"><i aria-hidden="true"></i>Артель мастеров</a>
             <span class="v-label">Пермь и Пермский край</span>
           </div>
           <div class="title__body" data-v-cue="0 1 0 0">
@@ -393,12 +417,13 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
             <p class="v-lede"><b>Меняем венцы и усиливаем фундаменты, ремонтируем кровли, утепляем и обновляем фасады. Перед началом работ осматриваем дом и составляем понятную смету.</b></p>
             <ul class="title__points">
               <li>Собственные строительные бригады</li>
-              <li>Договор и подробная смета</li>
-              <li>Поэтапная приёмка и фотоотчёт</li>
+              <li>Договор и согласованная смета</li>
+              <li>Поэтапная оплата по договору</li>
               <li>Гарантия на выполненные работы</li>
             </ul>
             <div class="title__cta">
-              <a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a>
+              <a class="v-btn" href="#zayavka" data-open-form data-form-action="preliminary">Получить предварительную оценку</a>
+              <a class="v-btn v-btn--ghost" href="#zayavka" data-open-form data-form-action="photos">Отправить фотографии дома</a>
               <a class="v-btn v-btn--ghost" href="tel:+79026324992">Позвонить</a>
             </div>
           </div>
@@ -431,26 +456,25 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
         <ol data-v-in data-v-stagger="70">
           <li>
             <img src="assets/svc-walls.webp" alt="Замена венца: новый бревенчатый венец в стене сруба" width="1200" height="800" loading="lazy" decoding="async">
-            <div><h3><b>01</b>Замена венцов и ремонт стен</h3>
-            <p>Подъём дома, замена сгнивших венцов и участков стен, выравнивание конструкции.</p></div>
+            <div><h3><b>01</b><a href="zamena-ventsov.html">Замена венцов и ремонт стен</a></h3>
+            <p>Подъём дома, замена сгнивших венцов и участков стен, выравнивание конструкции. <a href="zamena-ventsov.html">Подробнее об услуге</a></p></div>
           </li>
           <li>
-            <img src="assets/svc-found.webp" alt="Дом поднят на домкратах, под стеной новый фундамент" width="1200" height="800" loading="lazy" decoding="async">
-            <div><h3><b>02</b>Фундаменты</h3>
-            <p>Усиление и ремонт фундамента, винтовые сваи, металлические балки, выравнивание дома.</p></div>
+            <img src="assets/svc-found.webp" alt="Дом стоит на новом фундаменте после усиления" width="1200" height="800" loading="lazy" decoding="async">
+            <div><h3><b>02</b><a href="fundamenty.html">Фундаменты</a></h3>
+            <p>Усиление и ремонт фундамента, винтовые сваи, металлические балки, выравнивание дома. <a href="fundamenty.html">Подробнее об услуге</a></p></div>
           </li>
           <li>
             <img src="assets/svc-roof.webp" alt="Новая стропильная система на старом срубе" width="1200" height="800" loading="lazy" decoding="async">
-            <div><h3><b>03</b>Кровельные работы</h3>
-            <p>Ремонт и замена кровли, стропильная система, утепление, водостоки и примыкания.</p></div>
+            <div><h3><b>03</b><a href="krovlya.html">Кровельные работы</a></h3>
+            <p>Ремонт и замена кровли, стропильная система, утепление, водостоки и примыкания. <a href="krovlya.html">Подробнее об услуге</a></p></div>
           </li>
           <li>
             <img src="assets/svc-fasad.webp" alt="Обновлённый фасад фахверкового дома с новыми окнами" width="1200" height="800" loading="lazy" decoding="async">
-            <div><h3><b>04</b>Фасады и окна</h3>
-            <p>Утепление, обшивка фасада, конопатка, установка окон, обсада и окосячка.</p></div>
+            <div><h3><b>04</b><a href="fasady-okna.html">Фасады и окна</a></h3>
+            <p>Утепление, обшивка фасада, конопатка, установка окон, обсада и окосячка. <a href="fasady-okna.html">Подробнее об услуге</a></p></div>
           </li>
         </ol>
-        <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a></div>
       </div>
     </section>
 
@@ -474,7 +498,7 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
             <span class="ba__tag ba__tag--after">Стало</span>
           </div>
         </div>
-        <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a></div>
+        <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form data-form-action="similar">Обсудить похожий объект</a></div>
       </div>
     </section>
 
@@ -496,7 +520,6 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
           <li><figure><div class="fig"><img src="assets/work5.webp" alt="Гостиная с большими окнами после ремонта" width="1200" height="1600" loading="lazy" decoding="async"></div><figcaption><b>05</b><span>Гостиная с новыми окнами</span></figcaption></figure></li>
           <li><figure><div class="fig"><img src="assets/work6.webp" alt="Комната с деревянным потолком и широким окном" width="1200" height="1600" loading="lazy" decoding="async"></div><figcaption><b>06</b><span>Комната после отделки</span></figcaption></figure></li>
         </ul>
-        <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a></div>
       </div>
     </section>
 
@@ -511,7 +534,7 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
           <div class="reviews__rating">
             <span class="reviews__num v-nums">5,0</span>
             <span class="reviews__stars" data-r="5" role="img" aria-label="рейтинг 5 из 5"></span>
-            <span>20 отзывов</span>
+            <span>21 отзыв</span>
             <a class="reviews__all" href="https://www.avito.ru/user/902a6b497ba18868a657e92677857720/profile" rel="noopener">Читать все отзывы на Авито</a>
           </div>
         </div>
@@ -530,7 +553,6 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
           </li>
         </ul>
         <p class="reviews__note">Тексты отзывов приводим без правок, как опубликованы на Авито. Рейтинг и число отзывов – по странице продавца.</p>
-        <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a></div>
       </div>
     </section>
 
@@ -541,16 +563,16 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
           <div class="estimate__intro" data-v-in data-v-stagger="70">
             <span class="v-label">Порядок работы</span>
             <h2 class="v-display">Как мы работаем</h2>
-            <p><b>Стоимость зависит от состояния дома, объёма работ и выбранных материалов.</b> После осмотра подготовим подробную смету по каждому виду работ: она фиксируется в договоре и меняется только допсоглашением.</p>
+            <p><b>Стоимость зависит от состояния дома, объёма работ и выбранных материалов.</b> Предварительная консультация и визуальный осмотр в Перми и ближайших районах бесплатны, выезд на удалённые объекты согласовывается отдельно. Стоимость и объём работ фиксируются в договоре. Скрытые дефекты и дополнительные работы согласовываем с вами отдельно.</p>
           </div>
           <ul class="lines" data-v-in data-v-stagger="50">
-            <li><span>01</span><h3>Осмотр и оценка</h3><p>Выезжаем, проверяем фундамент, венцы, стены и кровлю, замеряем перекосы, фотографируем для сметы.</p></li>
-            <li><span>02</span><h3>Смета и договор</h3><p>Перечень работ с ценами, сроки и график оплаты этапами. Фиксируется в договоре, без скрытых платежей.</p></li>
-            <li><span>03</span><h3>Работы по этапам</h3><p>Каждый вид работ принимаете по акту. Оплата после приёмки, не вперёд. Фотоотчёт по ходу работ.</p></li>
+            <li><span>01</span><h3>Консультация и осмотр</h3><p>Начинаем с предварительной консультации и визуального осмотра: проверяем фундамент, венцы, стены и кровлю. Если нужны вскрытие конструкций, замеры и детальная смета, подробное техническое обследование согласовываем отдельно.</p></li>
+            <li><span>02</span><h3>Смета и договор</h3><p>Перечень работ, стоимость, объём и сроки фиксируются в договоре. В нём же прописан график оплаты. Скрытые дефекты и дополнительные работы согласовываем с вами отдельно.</p></li>
+            <li><span>03</span><h3>Работы по этапам</h3><p>Каждый согласованный этап принимаете по акту. Работы оплачиваются поэтапно после выполнения и приёмки этапа. Материалы заказчик оплачивает авансом перед закупкой. Фотоотчёт по ходу работ.</p></li>
             <li><span>04</span><h3>Материалы</h3><p>Марки и объёмы – в спецификации к смете. Закупаем сами и отчитываемся чеками.</p></li>
-            <li><span>05</span><h3>Уборка и вывоз</h3><p>После сдачи вывозим строительный мусор, участок оставляем чище, чем приняли.</p></li>
+            <li><span>05</span><h3>Сбор и вывоз мусора</h3><p>Сбор строительного мусора на объекте может входить в состав работ. Погрузка, вывоз и утилизация зависят от объёма и условий и указываются в смете отдельной строкой.</p></li>
           </ul>
-          <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a></div>
+          <div class="sec-cta"><a class="v-btn" href="#zayavka" data-open-form data-form-action="question">Задать вопрос мастеру</a></div>
         </div>
         <figure class="estimate__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.4">
           <div class="fig"><img src="assets/estimate-real.webp" alt="Сборка каркаса перекрытия на нашем объекте" width="1200" height="554" loading="lazy" decoding="async"></div>
@@ -560,24 +582,24 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
     </section>
 
     <!-- КОЛОФОН: заявка на осмотр -->
-    <section class="colophon" data-v-act="flow" id="zayavka" aria-label="Записаться на осмотр">
+    <section class="colophon" data-v-act="flow" id="zayavka" aria-label="Оставить заявку">
       <div class="v-wrap">
         <div class="colophon__grid">
           <div data-v-in data-v-stagger="70">
             <span class="v-label">Заявка</span>
             <h2 class="v-display">Начнём с осмотра вашего дома</h2>
-            <p class="colophon__price">Оставьте заявку – перезвоним, уточним, что с домом, и договоримся об осмотре. <span>После осмотра подготовим подробную смету по каждому виду работ. Смета фиксируется в договоре.</span></p>
+            <p class="colophon__price">Оставьте заявку – перезвоним, уточним, что с домом, и договоримся о консультации или осмотре. <span>Стоимость и объём работ фиксируются в договоре. Скрытые дефекты и дополнительные работы согласовываются с вами отдельно.</span></p>
             <p class="colophon__season"><b>На связи с 9 до 20.</b> Если не ответили сразу – перезвоним в течение часа.</p>
           </div>
           <div class="colophon__meta" data-v-in data-v-stagger="80">
             <div class="crew">
               <div class="crew__photo"><img src="assets/ildar.webp" alt="Ильдар, руководитель «Артель мастеров»" width="600" height="600" loading="lazy" decoding="async"></div>
-              <div class="crew__text"><b>Ильдар</b><span>Руководитель компании лично контролирует ключевые этапы работ</span></div>
+              <div class="crew__text"><b>Ильдар, руководитель «Артели мастеров»</b><span>Расскажите, что произошло с домом. Посмотрю фотографии, задам уточняющие вопросы и предложу возможные варианты ремонта.</span></div>
             </div>
             <a class="colophon__tel" href="tel:+79026324992">+7 (902) 632-49-92</a>
             <span class="colophon__geo">Пермь и Пермский край · выезжаем на участок</span>
-            <a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a>
-            <p class="colophon__after">Осмотр ни к чему не обязывает: посмотрели дом, получили смету, дальше решайте сами.</p>
+            <a class="v-btn" href="#zayavka" data-open-form data-form-action="inspection">Пригласить специалиста на осмотр</a>
+            <p class="colophon__after">Предварительная консультация и визуальный осмотр в Перми и ближайших районах бесплатны. Подробное обследование и выезд на удалённые объекты согласовываются отдельно.</p>
           </div>
         </div>
         <footer class="colophon__foot">
@@ -589,20 +611,20 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
 
   <!-- Липкая панель кнопок на мобильном -->
   <div class="mbar">
-    <a class="v-btn" href="#zayavka" data-open-form>Записаться на осмотр</a>
+    <a class="v-btn" href="#zayavka" data-open-form data-form-action="estimate">Получить оценку</a>
     <a class="v-btn v-btn--ghost" href="tel:+79026324992">Позвонить</a>
   </div>
   </main>
 
-  <!-- ФОРМА ЗАЯВКИ: имя, контакт, что нужно. Заявка уходит в мессенджер Ильдара через бота.
+  <!-- ФОРМА ЗАЯВКИ: имя, контакт, сообщение и при необходимости фотографии. Заявка уходит в мессенджер Ильдара через бота.
        Адрес webhook бота задаётся в ZAYAVKA_WEBHOOK ниже в скрипте: пока бот не создан,
        форма честно сообщает об ошибке и предлагает позвонить -->
   <div class="zayavka" id="zayavkaModal" role="dialog" aria-modal="true" aria-labelledby="zayavkaTitle">
   <div class="zayavka__panel">
     <button class="zayavka__close" type="button" data-close-form aria-label="Закрыть форму">×</button>
-    <span class="v-label">Заявка</span>
-    <h2 class="v-display" id="zayavkaTitle">Записаться на осмотр</h2>
-    <p>Оставьте контакты – перезвоним в течение часа в рабочее время (с 9 до 20) и договоримся об осмотре.</p>
+    <span class="v-label" data-form-eyebrow>Оценка</span>
+    <h2 class="v-display" id="zayavkaTitle">Получить оценку</h2>
+    <p data-form-desc>Опишите, что происходит с домом. Ильдар свяжется с вами в рабочее время, уточнит детали и подскажет, с чего начать.</p>
     <form id="zayavkaForm" novalidate>
       <label>Ваше имя
         <input type="text" name="name" autocomplete="name" required>
@@ -610,15 +632,30 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
       <label>Как с вами связаться
         <input type="text" name="contact" autocomplete="tel" placeholder="Телефон или мессенджер" required>
       </label>
-      <label>Что нужно сделать
+      <label><span data-form-msg-label>Что происходит с домом</span>
         <textarea name="msg" rows="3" placeholder="Например: просел угол старого дома, нужна замена венцов"></textarea>
       </label>
+
+      <fieldset class="zayavka__photos" data-form-photos>
+        <legend>Фотографии дома <span data-form-photos-optional>(необязательно)</span></legend>
+        <p class="zayavka__photos-hint" id="zayavkaPhotosHint">До 5 фото, каждое до 10 МБ. JPG, PNG или HEIC. Большие снимки автоматически уменьшим перед отправкой.</p>
+        <label class="zayavka__file">
+          <input type="file" name="photos" accept="image/jpeg,image/png,image/heic,image/heif,.jpg,.jpeg,.png,.heic,.heif" multiple data-photos-input aria-describedby="zayavkaPhotosHint zayavkaPhotosNote">
+          <span>Выбрать фотографии</span>
+        </label>
+        <p class="zayavka__photos-note" id="zayavkaPhotosNote">Фото необязательно. Прикрепляйте снимки дома или участка без людей и документов в кадре. Фото используем для предварительной оценки ремонта.</p>
+        <ul class="zayavka__photo-list" data-photos-list aria-live="polite"></ul>
+        <p class="zayavka__photos-msg" data-photos-msg role="status" aria-live="polite"></p>
+      </fieldset>
+
       <label class="zayavka__agree">
-        <input type="checkbox" name="agree" required>
-        <span>Согласен на обработку персональных данных в соответствии с <a href="politika.html" target="_blank" rel="noopener">политикой обработки персональных данных</a></span>
+        <input type="checkbox" name="consent" required>
+        <span>Даю согласие на обработку персональных данных (<a href="soglasie.html" target="_blank" rel="noopener">текст согласия</a>)</span>
       </label>
-      <button class="v-btn" type="submit">Отправить заявку</button>
-      <p class="zayavka__ok" hidden>Заявка отправлена. Ильдар перезвонит в течение часа в рабочее время (9:00–20:00).</p>
+      <p class="zayavka__policy"><a href="politika.html" target="_blank" rel="noopener">Политика обработки персональных данных</a></p>
+      <input type="hidden" name="consentVersion" value="1.0">
+      <button class="v-btn" type="submit">Получить оценку</button>
+      <p class="zayavka__ok" hidden>Заявка отправлена. Ильдар свяжется с вами в течение часа в рабочее время (9:00–20:00).</p>
       <p class="zayavka__fail" hidden>Не удалось отправить заявку. Позвоните нам по телефону <a href="tel:+79026324992">+7 (902) 632-49-92</a>.</p>
     </form>
   </div>
@@ -637,8 +674,13 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
   </div>
 
 <script src="vibe.js"></script>
+<script src="zayavka.js?v=15"></script>
 <script>
   Vibe.mount(document.querySelector('.v-page'));
+
+  // Липкая шапка: видна сразу и всегда
+  var topbar = document.querySelector('[data-topbar]');
+  topbar.classList.add('is-on');
 
   // Звёзды отзывов: заливка по числу из data-r
   Array.prototype.forEach.call(document.querySelectorAll('.reviews__stars[data-r]'), function (el) {
@@ -690,83 +732,6 @@ _apxl.sendEvent = _apxl.sendEvent || function (args) {
     baFs.classList.remove('is-open'); document.body.style.overflow = '';
   });
 
-  // Форма заявки: модальное окно
-  var modal = document.getElementById('zayavkaModal');
-  Array.prototype.forEach.call(document.querySelectorAll('[data-open-form]'), function (b) {
-    b.addEventListener('click', function (e) {
-      e.preventDefault();
-      modal.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      var f = modal.querySelector('input[name="name"]');
-      if (f) f.focus();
-    });
-  });
-  function closeForm() { modal.classList.remove('is-open'); document.body.style.overflow = ''; }
-  document.querySelector('[data-close-form]').addEventListener('click', closeForm);
-  modal.addEventListener('click', function (e) { if (e.target === modal) closeForm(); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Escape') return;
-    if (modal.classList.contains('is-open')) closeForm();
-    if (baFs.classList.contains('is-open')) { baFs.classList.remove('is-open'); document.body.style.overflow = ''; }
-  });
-
-  // Отправка заявки. Webhook бота заказчика подключается здесь:
-  // как только бот создан, вписать его адрес в ZAYAVKA_WEBHOOK.
-  // Пока адрес не задан – форма честно показывает ошибку и телефон,
-  // сообщение «Заявка отправлена» появляется только после реальной доставки.
-  var ZAYAVKA_WEBHOOK = 'https://artel-zayavka.zhivye-cvety.workers.dev';
-  document.getElementById('zayavkaForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var form = e.target, ok = true;
-    Array.prototype.forEach.call(form.querySelectorAll('input[required]:not([type="checkbox"]), textarea[required]'), function (inp) {
-      var empty = !inp.value.trim();
-      inp.classList.toggle('is-err', empty);
-      if (empty) ok = false;
-    });
-    var agree = form.querySelector('input[name="agree"]');
-    var agreeBox = form.querySelector('.zayavka__agree');
-    agreeBox.classList.toggle('is-err', !agree.checked);
-    if (!agree.checked) ok = false;
-    if (!ok) return;
-
-    var btn = form.querySelector('button[type="submit"]');
-    var okMsg = form.querySelector('.zayavka__ok');
-    var failMsg = form.querySelector('.zayavka__fail');
-    failMsg.hidden = true;
-
-    var data = {
-      name: form.name.value.trim(),
-      contact: form.contact.value.trim(),
-      msg: form.msg.value.trim(),
-      sentAt: new Date().toISOString(),
-      page: location.href
-    };
-
-    if (!ZAYAVKA_WEBHOOK) { failMsg.hidden = false; return; }
-
-    btn.disabled = true;
-    fetch(ZAYAVKA_WEBHOOK, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data)
-    }).then(function (r) {
-      if (!r.ok) throw new Error('bad status');
-      btn.hidden = true;
-      okMsg.hidden = false;
-      // Заявка ушла, отправляем событие в счётчик Авито Рекламы
-      if (window._apxl && window._apxl.sendEvent) {
-        window._apxl.sendEvent({ type: 'reachGoal', id: 6779980, goalName: 'lead_form_submit' });
-      }
-      // Заявка ушла, отправляем цель в Яндекс Метрику
-      if (typeof window.ym === 'function') {
-        window.ym(115171687, 'reachGoal', 'lead_form_submit');
-      }
-    }).catch(function () {
-      failMsg.hidden = false;
-    }).finally(function () {
-      btn.disabled = false;
-    });
-  });
 </script>
 </body>
 </html>
